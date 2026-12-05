@@ -1,0 +1,19 @@
+{
+  "TaskName": "sleep",
+  "Manufacturer": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 256.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 27597.99609375,
+  "RecordingType": "continuous",
+  "EEGReference": "per-channel mastoid derivations, see channel names (M1/M2)",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 4,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 1,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "SOMNOscreen PSG, PSG+ or EEG 10-20 (SOMNOmedics)"
+}

@@ -1,0 +1,14 @@
+{
+  "onset": {
+    "Description": "Onset in seconds from the start of the recording (upstream 'Recording onset')"
+  },
+  "duration": {
+    "Description": "Duration in seconds (upstream 'Duration')"
+  },
+  "trial_type": {
+    "Description": "Upstream annotation text: 'Sleep stage W/N1/N2/N3/R' hypnogram epochs (30 s) and Lights off / Lights on markers, scored by HMC sleep technicians"
+  },
+  "linked_channel": {
+    "Description": "Upstream 'Linked channel' column"
+  }
+}

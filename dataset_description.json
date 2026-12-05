@@ -1,0 +1,25 @@
+{
+  "Name": "Haaglanden Medisch Centrum sleep staging database",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Diego Alvarez-Estevez",
+    "Roselyne Rijsman"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.13026/t79q-fr32",
+      "URL": "https://doi.org/10.13026/t79q-fr32"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0256111",
+    "https://physionet.org/content/hmc-sleep-staging/1.1/"
+  ],
+  "EthicsApprovals": [
+    "Ethics approval for reuse of this dataset was granted by the Zuid-West Holland institutional review board (METC-19-065)."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

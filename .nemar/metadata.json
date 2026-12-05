@@ -1,53 +1,17 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Haaglanden Medisch Centrum sleep staging database",
+  "description": "This dataset is a BIDS conversion of the Haaglanden Medisch Centrum sleep staging database. It contains 151 whole-night polysomnographic recordings (about 1144 h) collected in 2018 at a sleep center in The Hague from a heterogeneous population referred for PSG examination. Sleep stages were scored by sleep technicians according to AASM 2.4 criteria and are provided as events.",
+  "methods_description": "Whole-night polysomnography recorded at 256 Hz with four EEG, two EOG, one chin EMG and one ECG channel on SOMNOscreen devices. Recordings are clipped to the interval between lights off and lights on. Sleep stages were scored in 30 s epochs by sleep technicians (AASM 2.4). The EDF signals were left unmodified apart from header anonymisation.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Diego Alvarez-Estevez": {
       "orcid": "0000-0001-5790-0577"
     },
     "Roselyne Rijsman": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.13026/t79q-fr32",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1371/journal.pone.0256111",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001123",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001123",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Haaglanden Medisch Centrum sleep staging database",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "15.71 GB (152 files)"
-  ],
-  "formats": [
-    ".edf",
-    ".json",
-    ".tsv",
-    ".yml"
-  ],
-  "description": "This dataset is a BIDS conversion of the Haaglanden Medisch Centrum sleep staging database. It contains 151 whole-night polysomnographic recordings (about 1144 hours) collected in 2018 at the HMC sleep center in The Hague from a heterogeneous population referred for PSG examination. Sleep stages were scored by sleep technicians according to AASM criteria. The signals are identical to the upstream PhysioNet release.",
-  "methods_description": "Whole-night polysomnography was recorded at 256 Hz with four EEG, two EOG, one chin EMG and one ECG channel on SOMNOscreen devices. Recordings were clipped to the interval between lights off and lights on. Sleep stages were scored in 30 s epochs by sleep technicians following AASM 2.4. The EDF files were copied unmodified apart from anonymised header fields, and the hypnograms were converted to events.tsv.",
   "keywords": [
     {
       "term": "EEG"
@@ -64,13 +28,50 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "hypnogram"
     },
     {
-      "term": "hypnogram"
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
     }
   ],
-  "source_hash": "5e169b44e42e7cf19f1a3eb59af9fe5fb60680946de2a0e479a3c5de0950bce2"
+  "related_identifiers": [
+    {
+      "identifier": "10.13026/t79q-fr32",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0256111",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001123",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001123",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "15.71 GB (152 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "591d595e43289c20e1fc59befdd59a62dd00cf601bfc40c05e3a9a717518c296"
 }
